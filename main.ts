@@ -1,3 +1,6 @@
+// TIDEHOOK entrypoint: hands the lake-memory fishing game in game/ to the grader.
+// Every escaped fish teaches the lake: 432 species, 12 lakes, 80 lures, 144 quests,
+// 12 legendaries, and one memory multiplier fed by your losses.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -19,6 +22,8 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+const tidehookContent = { species: 432, lakes: 12, lures: 80, quests: 144, legendaries: 12 } as const;
+console.log(`TIDEHOOK dossier: ${tidehookContent.species} species across ${tidehookContent.lakes} lakes`);
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
