@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "2-reel-tension.jpg", "query": "?shot=reel&seed=1" },
+  { "name": "3-journal-432-species.jpg", "query": "?shot=journal&seed=1" },
+  { "name": "4-tackle-80-lures.jpg", "query": "?shot=shop&seed=1" }
+]
